@@ -15,13 +15,13 @@ Guess the Pokemon images for all 1025 Pokemon, as `1000×563` WebP.
 ```
 https://gamecord.github.io/assets/pokemon/hidden/{id}.webp
 ```
-<img src="https://gamecord.github.io/assets/pokemon/hidden/25.webp" width="400" alt="Hidden Pikachu">
+<img src="pokemon/hidden/25.webp" width="400" alt="Hidden Pikachu">
 
 ### **Answer Image**
 ```
 https://gamecord.github.io/assets/pokemon/revealed/{id}.webp
 ```
-<img src="https://gamecord.github.io/assets/pokemon/revealed/25.webp" width="400" alt="Revealed Pikachu">
+<img src="pokemon/revealed/25.webp" width="400" alt="Revealed Pikachu">
 
 ## ❔ Support
 <a href="https://discord.gg/invite/GaczkwfgV9">
